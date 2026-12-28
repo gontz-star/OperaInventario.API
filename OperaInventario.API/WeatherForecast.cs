@@ -10,5 +10,6 @@ namespace OperaInventario.API
 
         public string? Summary { get; set; }
 
+
     }
 }
